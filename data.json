@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:30:40.866Z",
+  "updated": "2026-12-23T11:30:28.218Z",
   "liveThisRun": 8,
   "total": 8,
   "failed": [],
@@ -11,6 +11,6 @@
     "yield2yr": 4.86,
     "debtGDP": 122,
     "spx": 7349,
-    "gold": 3614
+    "gold": 3623
   }
 }
