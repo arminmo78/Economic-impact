@@ -1,16 +1,18 @@
 {
-  "updated": "2026-12-30T16:09:11.279Z",
-  "liveThisRun": 8,
+  "updated": "2026-12-30T22:07:21.766Z",
+  "liveThisRun": 7,
   "total": 8,
-  "failed": [],
+  "failed": [
+    "gold"
+  ],
   "values": {
     "fedFunds": 4.14,
     "corePCE": 3.4,
     "unemployment": 4,
-    "yield10yr": 5.04,
+    "yield10yr": 5.07,
     "yield2yr": 4.85,
     "debtGDP": 121,
-    "spx": 7359,
+    "spx": 7331,
     "gold": 3549
   }
 }
